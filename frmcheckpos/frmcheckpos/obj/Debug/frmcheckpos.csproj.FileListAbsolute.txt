@@ -1,0 +1,10 @@
+C:\EVER SOLIS\Proyectos visual\frmcheckpos\frmcheckpos\bin\Debug\frmcheckpos.exe.config
+C:\EVER SOLIS\Proyectos visual\frmcheckpos\frmcheckpos\bin\Debug\frmcheckpos.exe
+C:\EVER SOLIS\Proyectos visual\frmcheckpos\frmcheckpos\bin\Debug\frmcheckpos.pdb
+C:\EVER SOLIS\Proyectos visual\frmcheckpos\frmcheckpos\obj\Debug\frmcheckpos.csproj.AssemblyReference.cache
+C:\EVER SOLIS\Proyectos visual\frmcheckpos\frmcheckpos\obj\Debug\frmcheckpos.Form1.resources
+C:\EVER SOLIS\Proyectos visual\frmcheckpos\frmcheckpos\obj\Debug\frmcheckpos.Properties.Resources.resources
+C:\EVER SOLIS\Proyectos visual\frmcheckpos\frmcheckpos\obj\Debug\frmcheckpos.csproj.GenerateResource.cache
+C:\EVER SOLIS\Proyectos visual\frmcheckpos\frmcheckpos\obj\Debug\frmcheckpos.csproj.CoreCompileInputs.cache
+C:\EVER SOLIS\Proyectos visual\frmcheckpos\frmcheckpos\obj\Debug\frmcheckpos.exe
+C:\EVER SOLIS\Proyectos visual\frmcheckpos\frmcheckpos\obj\Debug\frmcheckpos.pdb
